@@ -10,7 +10,7 @@ So far: 55 out of 100. Nora comes back tomorrow.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(ENTRY if ENTRY.endswith("\n") else ENTRY + "\n")
     print(ENTRY, end="")
 
 
